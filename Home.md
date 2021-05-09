@@ -26,4 +26,5 @@
 ### 2021. 05\. 09\.
 - filetime2 함수 작성
 - readme 작성
-
+- datacmp 함수 작성
+- timecmp 함수 작성
